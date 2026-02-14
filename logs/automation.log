@@ -1,0 +1,58 @@
+2026-02-12 19:36:21 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-02-12 19:36:21 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-02-12 19:36:22 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-02-12 19:36:22 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-02-12 19:36:24 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-02-12 19:36:34 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-02-12 19:36:41 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-02-12 19:40:18 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-02-12 19:40:19 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-02-12 19:40:19 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-02-12 19:40:19 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-02-12 19:40:20 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-02-12 19:40:21 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-02-12 19:40:21 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-02-12 19:40:26 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-02-12 19:43:51 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-02-12 19:43:51 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-02-12 19:43:52 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-02-12 19:43:52 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-02-12 19:43:53 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-02-12 19:43:54 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-02-12 19:43:54 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-02-12 19:43:59 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-02-12 19:48:35 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-02-12 19:48:36 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-02-12 19:48:36 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-02-12 19:48:36 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-02-12 19:48:37 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-02-12 19:48:38 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-02-12 19:48:38 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-02-12 19:48:43 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-02-12 19:54:37 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-02-12 19:54:37 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-02-12 19:54:38 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-02-12 19:54:38 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-02-12 19:54:40 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-02-12 19:54:40 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-02-12 19:54:40 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-02-12 19:54:45 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-02-12 19:54:48 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-02-12 20:55:45 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-02-12 20:55:45 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-02-12 20:55:46 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-02-12 20:55:46 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-02-12 20:55:48 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-02-12 20:55:48 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-02-12 20:55:48 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-02-12 20:55:54 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-02-12 20:55:56 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2026-02-12 20:59:25 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-02-12 20:59:25 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-02-12 20:59:25 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-02-12 20:59:25 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2026-02-12 20:59:27 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2026-02-12 20:59:27 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2026-02-12 20:59:27 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-02-12 20:59:33 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2026-02-12 20:59:35 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
